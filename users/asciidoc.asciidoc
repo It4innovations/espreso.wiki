@@ -1,0 +1,44 @@
+== simple wall 1 [link:uploads/0a154ac8f45bdfdaf985bd0c3c1c02b8/simple_wall_1.ecf[ecf]]
+
+This benchmark shows how to solve simple linear steady-state heat transfer problems with one material model and a simple Dirichlet boundary condition.
+
+=== Model description
+- 2D square latexmath:[$a = 1 [m\]$]
+- constant thickness latexmath:[$1\ [m\]$] set to all elements
+- material – aluminum alloy, isotropic material model, thermal conductivity latexmath:[$\lambda= 154\ [W\cdot m^{-1}\cdot K^{-1}\]$]
+- uniform initial temperature latexmath:[$293.15 [K\]$]
+- constant temperature - set to region **LEFT**, latexmath:[$temperature = 320 [K\]$]
+- constant temperature - set to region **RIGHT**, latexmath:[$temperature = 380 [K\]$]
+
+image::uploads/7aa56ef948947aa182a7508ff79d683e/simple_wall_001.png[]
+
+== Configuration file
+.square.ecf
+[%collapsible]
+====
+[source,text]
+----
+include::uploads/9f532e5a37c72b58824865189f4df765/square.ecf[]
+----
+====
+.output.ecf
+[%collapsible]
+====
+[source,text]
+----
+include::uploads/bcebee234521e74434e201f62712eed3/output.ecf[]
+----
+====
+[source,text]
+----
+include::uploads/4734bb3780837d9bcc4714fa8ed37949/simple_wall_1.compact.ecf[]
+----
+
+== Run the solver
+
+[source,bash]
+----
+$ mpirun -n 1 espreso -c simple_wall_1.ecf
+----
+
+== Results
