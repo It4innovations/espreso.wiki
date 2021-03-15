@@ -39,7 +39,7 @@ $ mesio -c conf.ecf HEXA --OUTPUT::LOGGER=PARSER
 ```
 Since different filter settings can produce different mesh parameters, we run mesio with all values and store particular logs as `HEXA.log`, `TETRA.log`, `PRISMA.log`, and `PYRAMID.log` into the directory with our test.
 
-At the end, we create files `__init__.py` and `tested.py`. The init file is used during traversing the `benchmarks` directory and has to occur in all `benchmarks`'s subdirectories  (you can use this file for *setup* and *teardown* functions). File `tested.py` contains functions with tests. The following code shows a possible content of this file:
+At the end, we create files `__init__.py` (this file has to be put to all sub-directories inside the `benchmarks` directory) and `tested.py`. The init file is used during traversing the `benchmarks` directory and has to occur in all `benchmarks`'s subdirectories  (you can use this file for *setup* and *teardown* functions). File `tested.py` contains functions with tests. The following code shows a possible content of this file:
 ```python
 import os
 from nose.tools import istest
