@@ -7,13 +7,16 @@
 
 ### [Programmers](/programmers/programmers)
 - [benchmarks](/programmers/benchmarks)
+- [api](/programmers/api)
+- [app](/programmers/app)
 - [basis](/programmers/basis)
-- [configuration](/programmers/configuration)
+- [configuration](/programmers/config)
 - [esinfo](/programmers/esinfo)
+- [mesh](/programmers/mesh)
 - [input](/programmers/input)
   - [parsers](/programmers/input.parsers)
   - [builder](/programmers/intput.builders)
-- [mesh](/programmers/mesh)
+
 - [output](/programmers/output)
 - [math](/programmers/math)
 - [physics](/programmers/physics)
@@ -21,7 +24,5 @@
   - [solvers](/programmers/physics.solvers)
   - [system](/programmers/physics.system)
 - [feti](/programmers/feti)
-- [app](/programmers/app)
-- [api](/programmers/api)
-- [gui](/programmers/gui)
+
 - [wrappers](/programmers/wrappers)
