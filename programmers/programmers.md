@@ -95,6 +95,5 @@ The source code is divided into several directories. Please, follow the link to 
 * Other
   * [*app*](/programmers/app) - the source code of executables
   * [*api*](/programmers/api) - ESPRESO API description
-  * [*gui*](/programmers/gui) - ESPRESO GUI description
   * [*wrappers*](/programmers/wrappers) - third party libraries wrappers
 
