@@ -47,7 +47,7 @@ int main(int argc, char **argv)
 	// read the configuration file (we need to habe initialized MPI)
 	ECF::init(&argc, &argv, "espreso");
 	// we can divide process into more instances (now we have readed 'mesh_duplication')
-    info::mpi::divide(info::ecf->input.decomposition.mesh_duplication);
+	info::mpi::divide(info::ecf->input.decomposition.mesh_duplication);
 	// we can finish initialization of the MPITools (now we have readed 'scalability_limit')
 	MPITools::setSubset(info::ecf->input.third_party_scalability_limit);
 
@@ -57,8 +57,8 @@ int main(int argc, char **argv)
 
 	// mesh pre-processing
 	Mesh::init();
-    Mesh::load();
-    info::mesh->preprocess();
+	Mesh::load();
+	info::mesh->preprocess();
 	info::mesh->printMeshStatistics();
 	info::mesh->printDecompositionStatistics();
 	info::mesh->output->updateMesh();
@@ -68,7 +68,7 @@ int main(int argc, char **argv)
 	}
 
 	// delete structures in reverse order
-    eslog::endln("ESPRESO: RUN FINISHED");
+	eslog::endln("ESPRESO: RUN FINISHED");
 	Mesh::finish();
 	eslog::finish();
 
