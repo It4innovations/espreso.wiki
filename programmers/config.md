@@ -45,12 +45,12 @@ The above simple example contains library settings with an expression parameter 
 Options::Options()
 {
     REGISTER(ivalue, ECFMetaData()
-		.setdescription({ "Integer parameter." })
-		.setdatatype({ ECFDataType::POSITIVE_INTEGER }));
+        .setdescription({ "Integer parameter." })
+        .setdatatype({ ECFDataType::POSITIVE_INTEGER }));
 
     REGISTER(dvalue, ECFMetaData()
-		.setdescription({ "Double parameter." })
-		.setdatatype({ ECFDataType::FLOAT }));
+        .setdescription({ "Double parameter." })
+        .setdatatype({ ECFDataType::FLOAT }));
 
     REGISTER(map, ECFMetaData()
         .setdescription({ "Map first argument description.", "Map second argument description." })
@@ -61,8 +61,8 @@ Options::Options()
 LibrarySettings::LibrarySettings()
 {
     REGISTER(exp, ECFMetaData()
-		.setdescription({ "Expression parameter." })
-		.setdatatype({ ECFDataType::EXPRESSION }));
+        .setdescription({ "Expression parameter." })
+        .setdatatype({ ECFDataType::EXPRESSION }));
 
     REGISTER(options, ECFMetaData()
         .setdescription({ "Another options." }));
@@ -72,27 +72,27 @@ All parameters that should be visible (and readable) in an ecf file should be re
 
 ```cpp
 enum class ECFDataType {
-	BOOL,
-	STRING,
-	INTEGER,
-	POSITIVE_INTEGER,
-	NONNEGATIVE_INTEGER,
-	FLOAT,
-	ENUM_FLAGS,
-	OPTION,
-	REGION,
-	BOUNDARY_REGION,
-	ELEMENTS_REGION,
-	MATERIAL,
-	LOAD_STEP,
-	EXPRESSION,
-	TENSOR,
-	INTERVAL,
-	SPACE,
-	SEPARATOR,
-	BEGINBLOCK,
-	ENDBLOCK,
-	BEGINCOLLAPSEBLOCK
+    BOOL,
+    STRING,
+    INTEGER,
+    POSITIVE_INTEGER,
+    NONNEGATIVE_INTEGER,
+    FLOAT,
+    ENUM_FLAGS,
+    OPTION,
+    REGION,
+    BOUNDARY_REGION,
+    ELEMENTS_REGION,
+    MATERIAL,
+    LOAD_STEP,
+    EXPRESSION,
+    TENSOR,
+    INTERVAL,
+    SPACE,
+    SEPARATOR,
+    BEGINBLOCK,
+    ENDBLOCK,
+    BEGINCOLLAPSEBLOCK
 };
 
 Configuration::Configuration()
