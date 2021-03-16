@@ -99,18 +99,18 @@ Configuration::Configuration()
 {
     // integer value
     REGISTER(ivalue, ECFMetaData()
-		.setdescription({ "Integer parameter." })
-		.setdatatype({ ECFDataType::POSITIVE_INTEGER })); // 
+        .setdescription({ "Integer parameter." })
+        .setdatatype({ ECFDataType::POSITIVE_INTEGER })); // 
 
     // double value
     REGISTER(dvalue, ECFMetaData()
-		.setdescription({ "Integer parameter." })
-		.setdatatype({ ECFDataType::FLOAT }));
+        .setdescription({ "Integer parameter." })
+        .setdatatype({ ECFDataType::FLOAT }));
 
      // std::map<std::string, STRUCT> map
     REGISTER(map, ECFMetaData()
-			.setdescription({ "Settings for each load step", "LoadStep" })
-			.setdatatype({ ECFDataType::LOAD_STEP });
+        .setdescription({ "Settings for each load step", "LoadStep" })
+        .setdatatype({ ECFDataType::LOAD_STEP });
 
     // std::map<std::string, ECFExpression> temperature
     REGISTER(temperature, ECFMetaData()
@@ -122,11 +122,11 @@ Configuration::Configuration()
     // enum class OPTION { OPT1, OPT2, OPT3 };
     // OPTION options;
     option = OPTION::OPT1;
-	REGISTER(option, ECFMetaData()
-			.setdescription({ "Option paramters." })
-			.setdatatype({ ECFDataType::OPTION })
-			.addoption(ECFOption().setname("OPT1").setdescription("Option 1."))
-			.addoption(ECFOption().setname("OPT2").setdescription("Option 2."))
-			.addoption(ECFOption().setname("OPT3").setdescription("Option 3.")));
+    REGISTER(option, ECFMetaData()
+        .setdescription({ "Option paramters." })
+        .setdatatype({ ECFDataType::OPTION })
+        .addoption(ECFOption().setname("OPT1").setdescription("Option 1."))
+        .addoption(ECFOption().setname("OPT2").setdescription("Option 2."))
+        .addoption(ECFOption().setname("OPT3").setdescription("Option 3.")));
 }
 ```
