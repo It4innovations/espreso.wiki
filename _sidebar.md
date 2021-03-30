@@ -1,9 +1,10 @@
 ### [numbox](/home)
 - [installation](/installation)
 - [basic usage](/start)
+- [real world example](/example)
 
-### [User Guide](/users/users)
-- [test](test)
+<!-- ### [User Guide](/users/users)
+- [test](test) -->
 
 ### [Programmers](/programmers/programmers)
 - [benchmarks](/programmers/benchmarks)
@@ -14,15 +15,15 @@
 - [esinfo](/programmers/esinfo)
 - [mesh](/programmers/mesh)
 - [input](/programmers/input)
-  - [parsers](/programmers/input.parsers)
-  - [builder](/programmers/intput.builders)
+  <!-- - [parsers](/programmers/input.parsers)
+  - [builder](/programmers/intput.builders) -->
 
-- [output](/programmers/output)
-- [math](/programmers/math)
-- [physics](/programmers/physics)
+<!-- - [output](/programmers/output) -->
+<!-- - [math](/programmers/math) -->
+<!-- - [physics](/programmers/physics)
   - [kernels](/programmers/physics.kernels)
   - [solvers](/programmers/physics.solvers)
   - [system](/programmers/physics.system)
-- [feti](/programmers/feti)
+- [feti](/programmers/feti) -->
 
 - [wrappers](/programmers/wrappers)
