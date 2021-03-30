@@ -3,7 +3,7 @@
 
 # Loading an input mesh database
 
-Loading of an input mesh is based on the algorithm described [here](https://ieeexplore.ieee.org/document/8820782). The algorithm can reconstruct an unstructured mesh databases in the distributed memory of supercomputers that allows for efficient parallel loading and processing of databases even if they were not designed for parallel reading. The algorithm is divided into two part: (a) [parsing](/programmers/input.parsers) of an input database that must be tailored for a particular database format and (b) [reconstruction process](/programmers/input.builders) that builds a mesh from arbitrary scattered data across processes.
+Loading of an input mesh is based on the algorithm described [here](https://ieeexplore.ieee.org/document/8820782). The algorithm can reconstruct an unstructured mesh databases in the distributed memory of supercomputers that allows for efficient parallel loading and processing of databases even if they were not designed for parallel reading. The algorithm is divided into two part: (a) [parsing](programmers/input.parsers) of an input database that must be tailored for a particular database format and (b) [reconstruction process](programmers/input.builders) that builds a mesh from arbitrary scattered data across processes.
 
 The reconstructed mesh has several properties that are assured by the algorithm. Let the figure below describe a mesh with 2 bodies (2 non-connected parts), 3 regions of elements (red, blue, green), 1 region of boundary elements (elements 11, 24, 68, 40, 92, 15), and 1 region of nodes (blue nodes). Note that IDs of nodes and elements are irrelevant as same as their particular order within the database.
 

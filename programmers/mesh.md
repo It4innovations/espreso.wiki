@@ -3,9 +3,9 @@
 
 # Mesh
 
-Mesh is the holder for an unstructured mesh database. It is fundamental class of the library. It can be [loaded](/programmers/input) from [several](/programmers/input.parsers) commonly used databases. Mesh is used for simulation of a physical phenomena, then, results of the simulation can be [stored](/programmers/output).
+Mesh is the holder for an unstructured mesh database. It is fundamental class of the library. It can be [loaded](programmers/input) from [several](programmers/input.parsers) commonly used databases. Mesh is used for simulation of a physical phenomena, then, results of the simulation can be [stored](programmers/output).
 
-Mesh parameters are stored inside classes located inside the `src/mesh/store` directory. All classes are structures of vectors using [serializededata](/programmers/basis#containers) class. As the library is based on two levels decomposition, each class stores data for a current process only and data are divides into threads by parameter `distribution`. When the mesh is composed, one should be able to manipulate with data with nearest-neighbor operations only. The content of the classes is described below.
+Mesh parameters are stored inside classes located inside the `src/mesh/store` directory. All classes are structures of vectors using [serializededata](programmers/basis#containers) class. As the library is based on two levels decomposition, each class stores data for a current process only and data are divides into threads by parameter `distribution`. When the mesh is composed, one should be able to manipulate with data with nearest-neighbor operations only. The content of the classes is described below.
 
 ## node store
 

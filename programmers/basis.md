@@ -54,15 +54,15 @@ void getSequential()
 
 ## Evaluator
 
-Evaluator is the main class used for evaluation parameters from *ecf* files. Currently, each parameter can be set to an arbitrary expression that can be parsed by the [ExprTk](https://github.com/ArashPartow/exprtk) library or a table. In addition, each expression can contain parameters *COORDINATE_X*, *COORDINATE_Y*, *COORDINATE_Z*, *TEMPERATURE*, *TIME*, *FREQUENCY*. A particular set of allowed parameters are described in [ecf configuration](/programmers/config).
+Evaluator is the main class used for evaluation parameters from *ecf* files. Currently, each parameter can be set to an arbitrary expression that can be parsed by the [ExprTk](https://github.com/ArashPartow/exprtk) library or a table. In addition, each expression can contain parameters *COORDINATE_X*, *COORDINATE_Y*, *COORDINATE_Z*, *TEMPERATURE*, *TIME*, *FREQUENCY*. A particular set of allowed parameters are described in [ecf configuration](programmers/config).
 
 ## I/O files
 
-Input of the library can be loaded by MPI I/O or by the POSIX interface. Output is always stored by MPI I/O. The I/O interface supports loading/storing more file at the same time by *InputFilePack* and *OutputFilePack*. Since the interface use only subset of MPI processes for I/O operations, then, data are re-arranged to required positions, it is strongly recommended to load/store all files at the same time in order to avoid re-arrangement of small data more times (see [input](/programmers/input) or [output](/programmers/output) documentation for more details).
+Input of the library can be loaded by MPI I/O or by the POSIX interface. Output is always stored by MPI I/O. The I/O interface supports loading/storing more file at the same time by *InputFilePack* and *OutputFilePack*. Since the interface use only subset of MPI processes for I/O operations, then, data are re-arranged to required positions, it is strongly recommended to load/store all files at the same time in order to avoid re-arrangement of small data more times (see [input](programmers/input) or [output](programmers/output) documentation for more details).
 
 ## Logging
 
-Base classes for logging progress and duration of particular library's functions. Loggers are used by [eslog](/programmers/esinfo) namespace.
+Base classes for logging progress and duration of particular library's functions. Loggers are used by [eslog](programmers/esinfo) namespace.
 
 ## Space filling curve, K-D-tree, Interval-tree
 

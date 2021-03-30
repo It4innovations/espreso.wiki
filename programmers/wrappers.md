@@ -60,7 +60,7 @@ We describe the process with the example that adds a wrapper for library `foo` t
          |--w.foo.cpp
 ```
 
-The configuration script below calls `link_cxx` function that checks if library header(s) can be included and the libraries can be linked (click [here](/programmers/programmers#compilation) for complete list of available parameters). Checking is implemented by the composition of a simple `cpp` file with an empty main function. If parameter `fragment` is set, then the fragment is put into the body of the main function in order to check a particular library property (the size of integers used by the `foo` library in our case).
+The configuration script below calls `link_cxx` function that checks if library header(s) can be included and the libraries can be linked (click [here](programmers/programmers#compilation) for complete list of available parameters). Checking is implemented by the composition of a simple `cpp` file with an empty main function. If parameter `fragment` is set, then the fragment is put into the body of the main function in order to check a particular library property (the size of integers used by the `foo` library in our case).
 
 ```python
 def options(opt):
