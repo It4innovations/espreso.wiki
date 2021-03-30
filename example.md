@@ -45,7 +45,7 @@ $ mpirun -np 8 espreso -c BLADE.ecf
 
 run 2 MPI processes on each GPU.
 
-The configuration file that starts the solver with CUDA accelerators:
+The configuration file that starts the solver with CUDA accelerators (*.dat file can be found [here](data/BLADE_Q.zip)):
 ```
 # BLADE CONFIGURATION FILE
 
