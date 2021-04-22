@@ -15,15 +15,15 @@
 - [esinfo](esinfo)
 - [mesh](mesh)
 - [input](input)
-  <!-- - [parsers](programmers/input.parsers)
-  - [builder](programmers/intput.builders) -->
+  <!-- - [parsers](input.parsers)
+  - [builder](intput.builders) -->
 
-<!-- - [output](programmers/output) -->
-<!-- - [math](programmers/math) -->
-<!-- - [physics](programmers/physics)
-  - [kernels](programmers/physics.kernels)
-  - [solvers](programmers/physics.solvers)
-  - [system](programmers/physics.system)
-- [feti](programmers/feti) -->
+<!-- - [output](output) -->
+<!-- - [math](math) -->
+<!-- - [physics](physics)
+  - [kernels](physics.kernels)
+  - [solvers](physics.solvers)
+  - [system](physics.system)
+- [feti](feti) -->
 
 - [wrappers](wrappers)

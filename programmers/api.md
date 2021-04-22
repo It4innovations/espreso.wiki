@@ -3,7 +3,7 @@
 
 The library contains a simple C API that allows to utilize FETI based solvers in third party softwares. The interface is available via the `feti4i.h` header in the include directory and the `libfeti4i` library. An example of calling the library can be found in `src/api/apitester.cpp`. The tester uses the espreso physical module to assemble matrices and call the FETI solver through API.
 
-Usage of the library is scatched by the following code. The methods documentation can be found in the library header file.
+Usage of the library is scratched by the following code. The methods documentation can be found in the library header file.
 
 ```cpp
 #include "feti4i.h"

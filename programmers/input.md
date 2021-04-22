@@ -3,15 +3,15 @@
 
 # Loading an input mesh database
 
-Loading of an input mesh is based on the algorithm described [here](https://ieeexplore.ieee.org/document/8820782). The algorithm can reconstruct an unstructured mesh databases in the distributed memory of supercomputers that allows for efficient parallel loading and processing of databases even if they were not designed for parallel reading. The algorithm is divided into two part: (a) [parsing](programmers/input.parsers) of an input database that must be tailored for a particular database format and (b) [reconstruction process](programmers/input.builders) that builds a mesh from arbitrary scattered data across processes.
+Loading of an input mesh is based on the algorithm described [here](https://ieeexplore.ieee.org/document/8820782). The algorithm can reconstruct an unstructured mesh databases in the distributed memory of supercomputers that allows for efficient parallel loading and processing of databases even if they were not designed for parallel reading. The algorithm is divided into two part: (a) [parsing](input.parsers) of an input database that must be tailored for a particular database format and (b) [reconstruction process](input.builders) that builds a mesh from arbitrary scattered data across processes.
 
 The reconstructed mesh has several properties that are assured by the algorithm. Let the figure below describe a mesh with 2 bodies (2 non-connected parts), 3 regions of elements (red, blue, green), 1 region of boundary elements (elements 11, 24, 68, 40, 92, 15), and 1 region of nodes (blue nodes). Note that IDs of nodes and elements are irrelevant as same as their particular order within the database.
 
-![](/img/mesh.svg)
+![](mesh.svg)
 
 A possible output of the algorithm is depicted in the following picture. The mesh is decomposed into 3 parts (to 3 MPI processes). Nodes and elements are re-indexed to offsets (in order to allow simple querying). All boundary elements are on the same processes as their parents (e.g., element with ID=11 is stored on the process as element with ID=9). In addition, each process has information about the total number of nodes and elements of a particular type and their offset respect to other processes (see the listing at the end of this page to get more insight).
 
-![](/img/decomposition.svg)
+![](decomposition.svg)
 
 
 ```

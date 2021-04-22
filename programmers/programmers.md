@@ -47,7 +47,7 @@ Some numbox functionality is dependent on third party libraries. Wrappers of the
 * calling not-linked third party library ends with an error
 * wrappers resolve a potential conflict of more third party libraries
 
-Particular wrappers are described in more detail [here](programmers/wrappers)
+Particular wrappers are described in more detail [here](wrappers)
 
 ## Environment settings
 
@@ -66,7 +66,7 @@ Directory `env` also contains scripts for loading modules on IT4I clusters. Thes
 
 ## Benchmarks
 
-The benchmarks directory contains a basic set of examples for integrity testing of both mesio and espreso libraries. All tests are executed daily for the 'master' branch and if all tests pass, the branch is published to the 'release' repository on github. Hence, the github repository always contains a checked version. Detailed description of benchmarks can be found [here](programmers/benchmarks).
+The benchmarks directory contains a basic set of examples for integrity testing of both mesio and espreso libraries. All tests are executed daily for the 'master' branch and if all tests pass, the branch is published to the 'release' repository on github. Hence, the github repository always contains a checked version. Detailed description of benchmarks can be found [here](benchmarks).
 
 ## Source Code
 
@@ -75,25 +75,25 @@ The source code of the library is written in C++. Parallelization of the library
 The source code is divided into several directories. Please, follow the link to a separate page with a precise description.
 
 * basic utilities accessible through the library
-  * [*basis*](programmers/basis) - basic containers and utilities
-  * [*config*](programmers/config) - configuration of the library via `ecf` files and its reader
-  * [*esinfo*](programmers/esinfo) - globally accessible information (MPI, environment, logger, configuration, stepping)
+  * [*basis*](basis) - basic containers and utilities
+  * [*config*](config) - configuration of the library via `ecf` files and its reader
+  * [*esinfo*](esinfo) - globally accessible information (MPI, environment, logger, configuration, stepping)
 * mesh pre/post-processing routines (main sources of the mesio library)
-  * [*input*](programmers/input) - the core of the mesio tool
-    * [*parsers*](programmers/input.parsers) - description of parsers for available mesh database formats 
-    * [*builders*](programmers/input.builders) - description of massive parallel mesh builder
-  * [*mesh*](programmers/mesh) - stored mesh information and manipulations 
-  * [*output*](programmers/output) - storing the results into output database and monitoring reports
+  * [*input*](input) - the core of the mesio tool
+    * [*parsers*](input.parsers) - description of parsers for available mesh database formats 
+    * [*builders*](input.builders) - description of massive parallel mesh builder
+  * [*mesh*](mesh) - stored mesh information and manipulations 
+  * [*output*](output) - storing the results into output database and monitoring reports
 * physical engines
-  * [*math*](programmers/math) - vector and matrix manipulation routines
-  * [*physics*](programmers/physics) - physical matrices builder and solvers
-    * [*kernels*](programmers/physics.kernels) - physical matrices builders
-    * [*solvers*](programmers/physics.solvers) - physical matrices solver
-    * [*system*](programmers/physics.system) - generalization for different linear solvers (direct solver, FETI)
+  * [*math*](math) - vector and matrix manipulation routines
+  * [*physics*](physics) - physical matrices builder and solvers
+    * [*kernels*](physics.kernels) - physical matrices builders
+    * [*solvers*](physics.solvers) - physical matrices solver
+    * [*system*](physics.system) - generalization for different linear solvers (direct solver, FETI)
 * FETI linear solver
-  * [*feti*](programmers/feti) - the core of the espreso library
+  * [*feti*](feti) - the core of the espreso library
 * Other
-  * [*app*](programmers/app) - the source code of executables
-  * [*api*](programmers/api) - ESPRESO API description
-  * [*wrappers*](programmers/wrappers) - third party libraries wrappers
+  * [*app*](app) - the source code of executables
+  * [*api*](api) - ESPRESO API description
+  * [*wrappers*](wrappers) - third party libraries wrappers
 
