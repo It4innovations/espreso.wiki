@@ -1,20 +1,20 @@
-### [numbox](/home)
+### [numbox](home)
 - [installation](installation)
 - [basic usage](start)
 - [real world example](example)
 
-<!-- ### [User Guide](users/users)
+<!-- ### [User Guide](users)
 - [test](test) -->
 
-### [Programmers](programmers/programmers)
-- [benchmarks](programmers/benchmarks)
-- [api](programmers/api)
-- [app](programmers/app)
-- [basis](programmers/basis)
-- [configuration](programmers/config)
-- [esinfo](programmers/esinfo)
-- [mesh](programmers/mesh)
-- [input](programmers/input)
+### [Programmers](programmers)
+- [benchmarks](benchmarks)
+- [api](api)
+- [app](app)
+- [basis](basis)
+- [configuration](config)
+- [esinfo](esinfo)
+- [mesh](mesh)
+- [input](input)
   <!-- - [parsers](programmers/input.parsers)
   - [builder](programmers/intput.builders) -->
 
@@ -26,4 +26,4 @@
   - [system](programmers/physics.system)
 - [feti](programmers/feti) -->
 
-- [wrappers](programmers/wrappers)
+- [wrappers](wrappers)

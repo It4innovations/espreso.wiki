@@ -23,7 +23,7 @@ The *edata* class serves for iterating the *serializededata* class. It is compos
 
 The picture below shows how these three classes are interconnected. Both *data* and *boundaries* are instances of *tarray*. Hence, they are divided into threads (denoted by different gray colors in the figure). The *boundaries* array holds information about element's data boundaries (e.g., the second element's data start at position 2 and end at position 4; and the element's data are $x_2, x_3$). Since *tarray* holds data distribution among threads, it is possible to always process the same memory by the same thread.
 
-![](/img/serializededata.svg)
+![](serializededata.svg)
 
 Let *enodes* holds elements' nodes in the *serializededata* class. Then nodes of each element can be listed in the following way:
 
@@ -54,15 +54,15 @@ void getSequential()
 
 ## Evaluator
 
-Evaluator is the main class used for evaluation parameters from *ecf* files. Currently, each parameter can be set to an arbitrary expression that can be parsed by the [ExprTk](https://github.com/ArashPartow/exprtk) library or a table. In addition, each expression can contain parameters *COORDINATE_X*, *COORDINATE_Y*, *COORDINATE_Z*, *TEMPERATURE*, *TIME*, *FREQUENCY*. A particular set of allowed parameters are described in [ecf configuration](programmers/config).
+Evaluator is the main class used for evaluation parameters from *ecf* files. Currently, each parameter can be set to an arbitrary expression that can be parsed by the [ExprTk](https://github.com/ArashPartow/exprtk) library or a table. In addition, each expression can contain parameters *COORDINATE_X*, *COORDINATE_Y*, *COORDINATE_Z*, *TEMPERATURE*, *TIME*, *FREQUENCY*. A particular set of allowed parameters are described in [ecf configuration](config).
 
 ## I/O files
 
-Input of the library can be loaded by MPI I/O or by the POSIX interface. Output is always stored by MPI I/O. The I/O interface supports loading/storing more file at the same time by *InputFilePack* and *OutputFilePack*. Since the interface use only subset of MPI processes for I/O operations, then, data are re-arranged to required positions, it is strongly recommended to load/store all files at the same time in order to avoid re-arrangement of small data more times (see [input](programmers/input) or [output](programmers/output) documentation for more details).
+Input of the library can be loaded by MPI I/O or by the POSIX interface. Output is always stored by MPI I/O. The I/O interface supports loading/storing more file at the same time by *InputFilePack* and *OutputFilePack*. Since the interface use only subset of MPI processes for I/O operations, then, data are re-arranged to required positions, it is strongly recommended to load/store all files at the same time in order to avoid re-arrangement of small data more times (see [input](input) or [output](output) documentation for more details).
 
 ## Logging
 
-Base classes for logging progress and duration of particular library's functions. Loggers are used by [eslog](programmers/esinfo) namespace.
+Base classes for logging progress and duration of particular library's functions. Loggers are used by [eslog](esinfo) namespace.
 
 ## Space filling curve, K-D-tree, Interval-tree
 
